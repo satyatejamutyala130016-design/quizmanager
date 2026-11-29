@@ -46,6 +46,12 @@ FRONTEND_URL=http://localhost:5173
 
 Never commit real credentials or JWT secrets.
 
+## Production deployment
+
+- Deploy `frontend/` to Vercel and set `VITE_API_URL` to the backend's public origin (for example, `https://your-api.onrender.com`, without `/api`).
+- Set the backend's `NODE_ENV=production`, `MONGODB_URI`, `JWT_SECRET`, and `FRONTEND_URL=https://quizmanager.vercel.app` in the backend host's environment.
+- Redeploy the frontend after setting `VITE_API_URL` and the backend after setting its environment variables.
+
 ## Features
 
 - HTTP-only JWT cookie authentication
